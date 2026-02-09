@@ -4,7 +4,7 @@ A fix for OpenClaw to work with GLM4.5 and GLM4.6V
 OpenClaw currently (as of Feb 07 2026) doesn't run with GLM4.5 and GLM4.6V. The reason for this is that OpenClaw requires a chat template that accepts the "developer" role. GLM4.5 and 4.6 follow a chat template that only accepts the "system" role. So you will need to provide vLLM with a custom chat template for it to work.
 
 # How to Run
-The instructions below assum you are running vLLM using the community Docker container from eugr: https://github.com/eugr/spark-vllm-docker
+The instructions below assume you are running vLLM using the community Docker container from eugr: https://github.com/eugr/spark-vllm-docker
 
 ## 1. Get the vLLM docker container image ready
 1. git clone https://github.com/eugr/spark-vllm-docker.git
